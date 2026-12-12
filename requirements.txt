@@ -1,0 +1,13 @@
+
+--extra-index-url https://download.pytorch.org/whl/cu126
+
+torch
+torchvision
+torchaudio
+
+transformers
+peft
+datasets
+accelerate
+huggingface_hub
+bitsandbytes
